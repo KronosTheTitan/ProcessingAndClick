@@ -1,6 +1,8 @@
+package Core;
+
 import processing.core.PApplet;
 import java.util.ArrayList;
-import Math.Vector2;
+import Core.Math.Vector2;
 
 public class RenderContext extends PApplet {
     private int width;

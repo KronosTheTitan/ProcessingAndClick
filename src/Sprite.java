@@ -1,7 +1,10 @@
+import Core.FileHandling;
+import Core.GameObject;
+import Core.RenderContext;
 import processing.core.PImage;
-import Math.Vector2;
+import Core.Math.Vector2;
 
-public class Sprite extends GameObject{
+public class Sprite extends GameObject {
     PImage image;
     Vector2 position;
     Vector2 extents;

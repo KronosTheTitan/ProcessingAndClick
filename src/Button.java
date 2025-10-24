@@ -1,7 +1,10 @@
+import Core.GameObject;
+import Core.Input;
+import Core.RenderContext;
 import processing.core.PImage;
-import Math.Vector2;
+import Core.Math.Vector2;
 
-public class Button extends GameObject{
+public class Button extends GameObject {
     public Vector2 position;
     public Vector2 extents;
 

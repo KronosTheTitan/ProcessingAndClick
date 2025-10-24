@@ -1,3 +1,5 @@
+package Core;
+
 import processing.core.PImage;
 
 public class FileHandling {

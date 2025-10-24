@@ -1,4 +1,4 @@
-package Math;
+package Core.Math;
 
 public class Mathf {
     public static float PI = (float)Math.PI;

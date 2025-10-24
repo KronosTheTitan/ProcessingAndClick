@@ -1,4 +1,6 @@
-import Math.Vector2;
+import Core.GameObject;
+import Core.Math.Vector2;
+import Core.RenderContext;
 
 public class PerformanceOverlay extends GameObject {
 

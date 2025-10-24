@@ -1,3 +1,5 @@
+package Core;
+
 import processing.core.PApplet;
 
 public class RenderThread extends Thread {

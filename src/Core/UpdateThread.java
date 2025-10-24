@@ -1,3 +1,5 @@
+package Core;
+
 public class UpdateThread extends Thread {
     RenderContext context;
     public UpdateThread(RenderContext context){

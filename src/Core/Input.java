@@ -1,4 +1,6 @@
-import Math.Vector2;
+package Core;
+
+import Core.Math.Vector2;
 
 public class Input {
     private static RenderContext context;

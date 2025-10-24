@@ -1,4 +1,7 @@
-import processing.core.PApplet;
+import Core.Input;
+import Core.RenderContext;
+import Core.RenderThread;
+import Core.UpdateThread;
 
 public class Main {
     public static void main(String[] args) {

@@ -1,6 +1,9 @@
-import Math.Vector2;
+import Core.GameObject;
+import Core.Input;
+import Core.Math.Vector2;
+import Core.RenderContext;
 
-public class CursorFollower extends GameObject{
+public class CursorFollower extends GameObject {
 
     Vector2 position = new Vector2(0,0);
 
